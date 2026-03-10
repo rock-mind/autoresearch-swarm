@@ -19,5 +19,16 @@ AGENTS.md
 # Experimental code/artifacts
 dev/
 
-# Results file
+# Results
 results.tsv
+results.db
+results.db-wal
+results.db-shm
+report.md
+
+# Swarm workspaces
+workspaces/
+
+# Logs
+run.log
+*.log
